@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bhro7qd7476yf"]
+
+[ext_resource type="Script" uid="uid://d4m6wj4laf13y" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://cvf6gk2yjrcqq" path="res://icon.svg" id="1_7k104"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lvdrw"]
+bg_color = Color(0.4039033, 7.6407565e-07, 2.4065375e-08, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2s3on"]
+bg_color = Color(0, 0.7445714, 3.85046e-07, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 0, 1)
+
+[node name="Enemy" type="Node2D" unique_id=306735195]
+script = ExtResource("1_4gyqm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1978685396]
+texture = ExtResource("1_7k104")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=80751435]
+offset_left = -60.0
+offset_top = -90.0
+offset_right = 60.0
+offset_bottom = -75.0
+theme_override_styles/background = SubResource("StyleBoxFlat_lvdrw")
+theme_override_styles/fill = SubResource("StyleBoxFlat_2s3on")
+value = 50.0
+show_percentage = false

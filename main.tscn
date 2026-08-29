@@ -2,17 +2,20 @@
 
 [ext_resource type="Script" uid="uid://bdmqjruc0akko" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://gcvre0jov8x2" path="res://hero.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dywfrvxs6wxpe" path="res://ui_manager.tscn" id="3_h2yge"]
 
 [node name="Main" type="Node2D" unique_id=1129926162]
 script = ExtResource("1_0xm2m")
 
 [node name="Hero" parent="." unique_id=759220674 instance=ExtResource("1_ig7tw")]
-position = Vector2(540, 1600)
+position = Vector2(540, 1000)
 
 [node name="SpawnPosition" type="Marker2D" parent="." unique_id=1972149647]
-position = Vector2(540, 320)
+position = Vector2(540, 400)
 
 [node name="EnemyContainer" type="Node" parent="." unique_id=1727967250]
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=1729724845]
 autostart = true
+
+[node name="UIManager" parent="." unique_id=1331712564 instance=ExtResource("3_h2yge")]

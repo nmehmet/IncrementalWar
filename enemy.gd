@@ -2,9 +2,9 @@ extends Node2D
 class_name Enemy
 
 #Enemy stats. Later we will update here from outside
-var max_health: int = 50
+@export var max_health: int = 50
 var current_health: int
-var gold_reward: int
+var gold_reward: int = 5
 
 #We connect progress bar from node tree to script
 @onready var health_bar: ProgressBar = $ProgressBar

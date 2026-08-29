@@ -16,6 +16,7 @@ position = Vector2(540, 400)
 [node name="EnemyContainer" type="Node" parent="." unique_id=1727967250]
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=1729724845]
+wait_time = 3.0
 autostart = true
 
 [node name="UIManager" parent="." unique_id=1331712564 instance=ExtResource("3_h2yge")]

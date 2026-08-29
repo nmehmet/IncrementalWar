@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="IncrementalWar"
-run/main_scene="uid://gcvre0jov8x2"
+run/main_scene="uid://bs8gn8rferdlr"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

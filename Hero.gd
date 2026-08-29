@@ -28,7 +28,7 @@ func _on_attack_timer_timeout() -> void:
 		var target_enemy = enemies_in_scene[0]
 		
 		if not target_enemy.is_queued_for_deletion():
-			target_enemy.get_damage(GameManager.player_damage)
+			target_enemy.take_damage(GameManager.player_damage)
 	#This triggers every time the timer timeouts
 	#Later We use here for attacking enemie that stays front of array 
 	# but for now we printing somethings on the console
